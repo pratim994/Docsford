@@ -1,4 +1,6 @@
 from __future__ import annotations
+# this is deprecated from python 3.13 onwards but can still shave off milliseconds from latency by suspending type hints at runtime
+# useful  till 2029 , by that time 3.13 won't be supported and hence no need of backwards compatibility.
 
 from functools import lru_cache
 
